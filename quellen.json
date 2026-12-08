@@ -1,5 +1,33 @@
 [
   {
+    "datum": "2026-12",
+    "frage": "Ist es gesund, mich selbst zu verlieren?",
+    "lehrtexte": [
+      {
+        "wer": "Bericht über den Buddha",
+        "titel": "Verbundene Lehrreden 44.10, Mit Ānanda (Ānandasutta)",
+        "fundstelle": "Saṁyutta Nikāya 44.10, sn44.10:1.1–2.9",
+        "uebersetzung": "Übersetzung Sabbamitta (deutsch), Sujato (englisch)",
+        "link": "https://suttacentral.net/sn44.10/de/sabbamitta"
+      },
+      {
+        "wer": "Der Buddha",
+        "titel": "Verbundene Lehrreden 22.59, Das Kennzeichen dessen, was ohne Selbst ist (Anattalakkhaṇasutta)",
+        "fundstelle": "Saṁyutta Nikāya 22.59, sn22.59:7.1–12.3",
+        "uebersetzung": "Übersetzung Sabbamitta (deutsch), Sujato (englisch)",
+        "link": "https://suttacentral.net/sn22.59/de/sabbamitta"
+      }
+    ],
+    "studien": [
+      {
+        "angabe": "Pons, Galante, Van Dam & Lindner (2026). Scientific Reports 16.",
+        "was": "Befragung von 121 Menschen, die neben sich standen (Depersonalisation): 60 nach Meditation, 61 nach Stress, Angst oder anderen Anlässen. Erleben, Gefühlsfärbung, Nicht-Bewerten und Nicht-Reagieren im Vergleich.",
+        "link": "https://doi.org/10.1038/s41598-026-51014-y"
+      }
+    ],
+    "bilder": "Citipati, Wandmalerei in einem Kloster in Nepal, Foto Wonderlane (Wikimedia Commons), CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); Ausschnitte, Helligkeit und Farbe angepasst."
+  },
+  {
     "datum": "2026-11",
     "frage": "Lässt sich Mitgefühl üben?",
     "lehrtexte": [
