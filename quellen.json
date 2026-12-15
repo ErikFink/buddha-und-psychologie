@@ -1,6 +1,37 @@
 [
   {
     "datum": "2026-12",
+    "frage": "Kann ich auch in Bewegung meditieren?",
+    "lehrtexte": [
+      {
+        "wer": "Der Buddha",
+        "titel": "Die Anwendung der Achtsamkeit auf den heiligen Dharma (Saddharmasmṛtyupasthāna), Abschnitt Achtsamkeit auf den Körper",
+        "fundstelle": "Kangyur, Toh 287, F.151.b (der Wind, der Gehen, Kommen, Laufen und Springen bewirkt)",
+        "uebersetzung": "Englisch: Dharmachakra Translation Committee für 84000 (CC BY-NC-ND 3.0); deutsche Übertragung eigen, gekürzt",
+        "link": "https://read.84000.co/translation/toh287.html"
+      }
+    ],
+    "studien": [
+      {
+        "angabe": "Villemure, C., Čeko, M., Cotton, V. A. & Bushnell, M. C. (2015). Frontiers in Human Neuroscience 9, 281.",
+        "was": "14 erfahrene Yoga-Übende (6 bis 16 Jahre Praxis) und 14 körperlich aktive Vergleichspersonen, Hirnscan zu einem Zeitpunkt: mehr Jahre Praxis gingen mit mehr grauer Substanz in der linken Inselrinde einher, mehr Wochenstunden mit mehr grauer Substanz im linken Hippocampus und im hinteren Cingulum (dort vor allem die Meditationszeit). Ursache und Wirkung bleiben offen.",
+        "link": "https://doi.org/10.3389/fnhum.2015.00281"
+      },
+      {
+        "angabe": "Fincham, G. W., Mavor, K. & Dritschel, B. (2023). Mindfulness 14, 1171–1182.",
+        "was": "Online-Studie mit Zufallszuteilung, 284 Teilnehmende, 161 ausgewertet: zwei Wochen täglich 10 oder 30 Minuten Sitzmeditation oder achtsame Dehn- und Atemübung. Wohlbefinden stieg in allen Gruppen ähnlich; keine Gruppe ohne Meditation, meist Studierende; in den Bewegungsgruppen brachen mehr ab.",
+        "link": "https://doi.org/10.1007/s12671-023-02119-2"
+      },
+      {
+        "angabe": "Überblick: van Aalst u. a. (2020). Frontiers in Integrative Neuroscience 14, 34.",
+        "was": "Review von 34 Bildgebungsstudien zu Yoga: häufigste Befunde Inselrinde, Hippocampus, präfrontaler Cortex und Default-Mode-Netzwerk; meist kleine Gruppen ohne Zufallszuteilung.",
+        "link": "https://doi.org/10.3389/fnint.2020.00034"
+      }
+    ],
+    "bilder": "Fotos und Videos: Eriks Yoga- und Calisthenics-Unterricht (eigene Aufnahmen, Umgebung weichgezeichnet). Hirnbild: Schema auf dem MRT-Vorlagenhirn ICBM 152 NLin2009b (McConnell Brain Imaging Centre), Regionen nach dem Harvard-Oxford-Atlas (FSL), Orte nach Villemure u. a. 2015. Wandbild im Lukhang-Tempel, Lhasa: Foto Ian Baker, Hamid Sardar, Hon Wai Wai / Wellcome Trust, Wikimedia Commons, CC BY 4.0, Ausschnitt. Shakyamuni steigt vom Berg herab, China, spätes 13./frühes 14. Jh., The Metropolitan Museum of Art (40439), CC0."
+  },
+  {
+    "datum": "2026-12",
     "frage": "Stille Nacht? Warum ich Stille so schlecht aushalten kann.",
     "lehrtexte": [
       {
