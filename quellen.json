@@ -1,6 +1,39 @@
 [
   {
     "datum": "2026-12",
+    "frage": "Muss ich mitleiden, um mitfühlend zu sein?",
+    "lehrtexte": [
+      {
+        "wer": "Der Buddha",
+        "titel": "Mittlere Lehrreden 8, Selbstaustilgung (Sallekhasutta)",
+        "fundstelle": "Majjhima Nikāya 8, mn8:16.1, gekürzt; der Buddha spricht dort über das eigene Üben",
+        "uebersetzung": "Übersetzung Sabbamitta (deutsch)",
+        "link": "https://suttacentral.net/mn8/de/sabbamitta"
+      },
+      {
+        "wer": "Śāntideva",
+        "titel": "Eintritt in das Leben zum Erwachen (Bodhicaryāvatāra), Kapitel 8",
+        "fundstelle": "VIII.104–105",
+        "uebersetzung": "Sanskrit (GRETIL); in der Bildunterschrift sinngemäß, eigene Übertragung",
+        "link": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm"
+      }
+    ],
+    "studien": [
+      {
+        "angabe": "Buffone, A. E. K. u. a. (2017). Journal of Experimental Social Psychology.",
+        "was": "202 Personen halfen jemandem, dem es schlecht ging. Wer sich vorstellte, selbst in dieser Lage zu sein, zeigte eher eine körperliche Bedrohungsreaktion. Der Vorteil beim Blick auf den anderen war statistisch nur knapp. Gelesen wurde die Zusammenfassung.",
+        "link": "https://doi.org/10.1016/j.jesp.2017.04.001"
+      },
+      {
+        "angabe": "Klimecki, O. M., Leiberg, S., Ricard, M. & Singer, T. (2014). Social Cognitive and Affective Neuroscience 9(6), 873–879.",
+        "was": "25 junge Frauen übten je einen Kurstag und an Übungsabenden, zuerst Leid mitzufühlen, danach sich selbst und anderen mit Wärme und guten Wünschen zu begegnen. Beim Ansehen von Filmen über leidende Menschen nahmen belastende Gefühle erst zu, dann wieder ab, und angenehme nahmen zu. Die Reihenfolge war für alle gleich; verglichen wurde mit einer Gruppe, die ihr Gedächtnis trainierte.",
+        "link": "https://doi.org/10.1093/scan/nst060"
+      }
+    ],
+    "bilder": "Amitabha unter dem Wunschbaum, Zentraltibet, um 1700 (72419), und Buddha Shakyamuni und seine früheren Leben, Tibet, 1573–1619 (78196), The Metropolitan Museum of Art, CC0, Ausschnitte."
+  },
+  {
+    "datum": "2026-12",
     "frage": "Kann ich auch in Bewegung meditieren?",
     "lehrtexte": [
       {
