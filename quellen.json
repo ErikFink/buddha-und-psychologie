@@ -1,6 +1,27 @@
 [
   {
     "datum": "2026-12",
+    "frage": "Welches Geschenk kann dein Geist sich selbst machen?",
+    "lehrtexte": [
+      {
+        "wer": "Jamgön Kongtrul Lodrö Thaye",
+        "titel": "Schatzhaus des Wissens (The Treasury of Knowledge), Buch 8, Teil 3: The Elements of Tantric Practice",
+        "fundstelle": "S. 51 (die Vollendungsphase übt etwas, das nicht neu erschaffen wird und schon ganz da ist) und S. 105 (Auflösung der Visualisierung am Ende der Sitzung)",
+        "uebersetzung": "Englisch: Elio Guarisco und Ingrid McLeod, Snow Lion 2008; in der Bildunterschrift sinngemäß, eigene Übertragung",
+        "link": "https://search.worldcat.org/search?q=bn%3A9781559393058"
+      },
+      {
+        "wer": "Jamgön Kongtrul Lodrö Thaye",
+        "titel": "Schatzhaus des Wissens (The Treasury of Knowledge), Buch 6, Teil 3: Frameworks of Buddhist Philosophy",
+        "fundstelle": "S. 271 (das Mandala auflösen und ohne Bezugspunkt ruhen)",
+        "uebersetzung": "Englische Ausgabe, Snow Lion 2007; Hintergrund",
+        "link": "https://search.worldcat.org/search?q=bn%3A9781559392778"
+      }
+    ],
+    "bilder": "Chenrezig, Lotos und Silbe HRIH: eigene 3D-Darstellung. Amitabha unter dem Wunschbaum, Zentraltibet, um 1700 (72419), The Metropolitan Museum of Art, CC0, Ausschnitt, zwei kleine Ornamente retuschiert."
+  },
+  {
+    "datum": "2026-12",
     "frage": "Muss ich mitleiden, um mitfühlend zu sein?",
     "lehrtexte": [
       {
