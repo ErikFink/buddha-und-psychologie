@@ -1,6 +1,32 @@
 [
   {
     "datum": "2026-12",
+    "frage": "Warum nehme ich mir jedes Jahr dasselbe vor?",
+    "lehrtexte": [
+      {
+        "wer": "Gampopa",
+        "titel": "Kostbarer Schmuck der Befreiung (The Jewel Ornament of Liberation), Kapitel 9 und 10",
+        "fundstelle": "Kap. 10, S. 176 (sich dreimal am Tag und dreimal in der Nacht darauf besinnen); Kap. 9 (das Bodhisattva-Gelübde), sinngemäß",
+        "uebersetzung": "Englisch: Khenpo Konchog Gyaltsen Rinpoche, Snow Lion 1998; deutsche Übertragung eigen",
+        "link": "https://search.worldcat.org/search?q=bn%3A9781559390927"
+      }
+    ],
+    "studien": [
+      {
+        "angabe": "Milne, S., Orbell, S. & Sheeran, P. (2002). British Journal of Health Psychology 7, 163–184.",
+        "was": "248 Studierende, Zufallszuteilung, Selbstauskunft: In der Woche nach dem Plan trainierten 91 Prozent mit Lesetext und Plan mindestens einmal, 35 Prozent nur mit Lesetext, 38 Prozent ohne beides.",
+        "link": "https://doi.org/10.1348/135910702169420"
+      },
+      {
+        "angabe": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. & Wardle, J. (2010). European Journal of Social Psychology 40, 998–1009.",
+        "was": "96 Freiwillige wiederholten zwölf Wochen lang etwas Neues, jeden Tag im selben Moment, Selbstauskunft. Bei 39 Personen mit klarem Verlauf im Median 66 Tage, Spanne 18 bis 254 (über zwölf Wochen hinaus hochgerechnet). Keine Vergleichsgruppe; etwa die Hälfte wiederholte zu unregelmäßig.",
+        "link": "https://doi.org/10.1002/ejsp.674"
+      }
+    ],
+    "bilder": "Happy New Year, China, 1662–1722 (2025.93), Family Gathering on New Year’s Morning, China, 1760er Jahre (1942.825, Farben angeglichen, Glückszeichen überdeckt), und Phagmo Drupa und Tashipel, Zentraltibet, um 1236–1310 (1987.146), Cleveland Museum of Art, CC0, Ausschnitte. Feuerwerk im Kloster Fo Guang Shan, 2020: Foto 陳紹麒, https://commons.wikimedia.org/wiki/File:高雄佛光山.jpg. Funkenregen, Nuanquan, 2012: Foto Mengqi Huang, https://commons.wikimedia.org/wiki/File:The_Magic_of_Blacksmiths_03.jpg. Beide Fotos CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), zugeschnitten und mit Text versehen; die Folien 7 und 8 stehen ebenfalls unter CC BY-SA 4.0."
+  },
+  {
+    "datum": "2026-12",
     "frage": "Welches Geschenk kann dein Geist sich selbst machen?",
     "lehrtexte": [
       {
