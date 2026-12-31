@@ -1,6 +1,34 @@
 [
   {
     "datum": "2026-12",
+    "frage": "Wünschst du dir auch, dass 2027 ein besseres Jahr wird? (Reel)",
+    "lehrtexte": [
+      {
+        "wer": "Der Buddha",
+        "titel": "Vimalakirti-Sutra (The Teaching of Vimalakīrti), Kapitel 1",
+        "fundstelle": "Toh 176, F.180.a bis F.181.a (Shariputra und das reine Buddhaland), nacherzählt",
+        "uebersetzung": "Englisch: Robert A. F. Thurman, 84000; deutsche Nacherzählung eigen",
+        "link": "https://84000.co/translation/toh176"
+      },
+      {
+        "wer": "Huineng",
+        "titel": "Plattform-Sutra (The Platform Sutra of the Sixth Patriarch)",
+        "fundstelle": "S. 39 (das reine Land in uns), sinngemäß",
+        "uebersetzung": "Englisch: John R. McRae, BDK America; deutsche Übertragung eigen",
+        "link": "https://www.bdkamerica.org/product/the-platform-sutra-of-the-sixth-patriarch/"
+      },
+      {
+        "wer": "17. Karmapa Thaye Dorje",
+        "titel": "Interview mit John Consemulder, YouTube 2014",
+        "fundstelle": "ab 9:27 bis 11:32, Zitat bei 10:32",
+        "uebersetzung": "Englisch gesprochen; deutsche Übertragung eigen",
+        "link": "https://www.youtube.com/watch?v=Ga2iXaE2tEs&t=567s"
+      }
+    ],
+    "bilder": "Chenrezig und Landschaft: eigene 3D-Darstellung (Blender)."
+  },
+  {
+    "datum": "2026-12",
     "frage": "Warum nehme ich mir jedes Jahr dasselbe vor?",
     "lehrtexte": [
       {
